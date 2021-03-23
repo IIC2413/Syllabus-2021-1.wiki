@@ -3,3 +3,11 @@ Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para 
 ### Para la entrega 1
 
 * [Tutorial Servidor y BD Postgresql](https://github.com/IIC2413/Syllabus-2021-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql)(Servidor, Postgres, Filezilla, etc.)
+
+### Otros
+
+A continuación, tutoriales que podrían ser útiles para el desarrollo de las clases:
+
+* [Instalación y Ejecución Jupyter Notebooks](https://github.com/IIC2413/Syllabus-2021-1/wiki/Preparación-de-Jupyter-Notebooks)
+* [Instalación Local de SQLite3](https://github.com/IIC2413/Syllabus-2021-1/wiki/Sistemas-de-Bases-de-Datos-y-Tutorial-de-SQLite3)
+* [Instalación Local de PostgreSQL y psycopg2](https://github.com/IIC2413/Syllabus-2021-1/wiki/PostgreSQL-y-psycopg2)
