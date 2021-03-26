@@ -23,7 +23,7 @@
 
 El servidor está ubicado en `codd.ing.puc.cl`.
 
-Para acceder necesitamos un cliente SSH. En el caso de Unix o Mac podemos simplemente usar la terminal. Para Windows modernos sirve la PowerShell, mientras que en versiones de Windows antiguos necesitamos un cliente SSH, recomendamos el uso de [Putty](https://www.putty.org/). [Ver tutorial](https://github.com/IIC2413/Syllabus-2021-2/wiki/Conexión-con-Putty)
+Para acceder necesitamos un cliente SSH. En el caso de Unix o Mac podemos simplemente usar la terminal. Para Windows modernos sirve la PowerShell, mientras que en versiones de Windows antiguos necesitamos un cliente SSH, recomendamos el uso de [Putty](https://www.putty.org/). [Ver tutorial](https://github.com/IIC2413/Syllabus-2021-1/wiki/Conexión-con-Putty)
 
 Una vez en la terminal aplicamos el siguiente comando: 
 
