@@ -4,7 +4,7 @@ Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para 
 
 * [Ejecutar procedimientos almacenados](https://github.com/IIC2413/Syllabus-2021-1/wiki/Ejecutar-Procedimiento-Almacenado)
 * [Ejecutar Procedimiento Almacenado en la BD](https://github.com/IIC2413/Syllabus-2021-1/wiki/Ejecutar-Procedimientos-Almacenados-en-la-BD)
-
+* [Conexión a múltiples bases de datos de PSQL a través de PHP](https://github.com/IIC2413/Syllabus-2021-1/wiki/Conexi%C3%B3n-a-m%C3%BAltiples-bases-de-datos-de-PSQL-a-trav%C3%A9s-de-PHP)
 ### Para la entrega 1
 
 * [Tutorial Servidor y BD Postgresql](https://github.com/IIC2413/Syllabus-2021-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql) (Servidor, Postgres, Filezilla, etc.)
